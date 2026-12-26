@@ -10,30 +10,32 @@ Football Manager 27의 경기 화면을 중계방송 스타일로 바꾸는 비�
 
 [최신 버전 받기](https://github.com/dsgsdfhsdf/FM-BroadcastUI-Releases/releases/latest)
 
-| 파일 | 대상 |
-|---|---|
-| `BroadcastUI-Setup.exe` | BroadcastUI만 쓰는 경우 |
-| `BroadcastUI-FMJH-Setup.exe` | FMJH의 **경기 전 방송(FM27 Pre-match Broadcast)** 과 함께 쓰는 경우 |
+파일은 `BroadcastUI-Setup.exe` 하나입니다. 실행해서 두 가지를 고르면 됩니다.
 
-둘 중 하나만 설치하면 됩니다.
+| 선택 | 내용 |
+|---|---|
+| BroadcastUI만 / FMJH 해설패치와 함께 | FMJH의 **경기 전 방송(FM27 Pre-match Broadcast)** 을 함께 쓰는지 고릅니다. |
+| 모든 대회 / 바닐라 UI 대회만 | 전용 중계 화면이 있는 대회까지 바꿀지, FM 기본 화면이 나오는 대회만 바꿀지 고릅니다. |
+
+나중에 바꾸고 싶으면 다시 실행해서 고르면 됩니다.
 
 ## 필요한 것
 
 - Steam판 Football Manager 27
 - BepInEx 6 (IL2CPP)
-- FMJH 연동판: **경기 전 방송 0.12.5 이상 원본을 [FMJH](https://mods.jhstudiogames.com)에서 먼저 설치**해 주세요.
+- FMJH 해설패치와 함께 쓰는 경우: **경기 전 방송 0.12.5 이상 원본을 [FMJH](https://mods.jhstudiogames.com)에서 먼저 설치**해 주세요.
 
 ## 설치
 
 1. FM을 종료합니다.
-2. 설치기를 실행합니다. 게임 폴더는 자동으로 찾습니다.
-3. "설치 완료"가 나오면 FM을 실행합니다.
+2. `BroadcastUI-Setup.exe`를 실행합니다. 게임 폴더는 자동으로 찾습니다.
+3. 두 가지를 고르고 설치를 누릅니다.
 
-FM이 업데이트되거나 Steam에서 파일 무결성 검사를 하면 화면이 원래대로 돌아갑니다. 설치기를 다시 실행하면 됩니다.
+FM이 업데이트되거나 Steam에서 파일 무결성 검사를 하면 화면이 원래대로 돌아갈 수 있습니다. 다시 실행해서 설치하면 됩니다.
 
 ## 업데이트
 
-설치기를 실행할 때마다 새 버전을 확인합니다. 새 버전이 있으면 스스로 받아서 바뀐 뒤 설치까지 이어갑니다.
+실행할 때마다 새 버전을 확인합니다. 새 버전이 있으면 업데이트 버튼이 나오고, 누르면 받아서 설치까지 이어갑니다.
 
 ## 음악 넣기
 
@@ -44,12 +46,11 @@ FM이 업데이트되거나 Steam에서 파일 무결성 검사를 하면 화면
 
 ## 제거
 
-1. `Football Manager 27\BepInEx\plugins\BroadcastUI` 폴더를 지웁니다.
-2. Steam에서 Football Manager 27의 "게임 파일 무결성 확인"을 실행합니다.
+`BroadcastUI-Setup.exe`를 실행하고 왼쪽 아래의 "BroadcastUI 제거"를 누릅니다. 게임 파일은 원래대로 돌아가고, 넣어 둔 음악은 남습니다.
 
 ## 원작자 표기
 
-FMJH 연동판은 **FMJH**가 만든 경기 전 방송(FM27 Pre-match Broadcast)과 연동됩니다. 원작자의 동의를 받아 배포하며, FMJH의 플러그인, 음악, 이미지, 음성은 이 설치기에 들어 있지 않습니다.
+FMJH 해설패치 연동은 **FMJH**가 만든 경기 전 방송(FM27 Pre-match Broadcast)과 함께 동작합니다. 원작자의 동의를 받아 배포하며, FMJH의 플러그인, 음악, 이미지, 음성은 이 설치기에 들어 있지 않습니다.
 
 - 원작: FMJH, https://mods.jhstudiogames.com
 
