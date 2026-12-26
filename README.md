@@ -6,6 +6,8 @@ Football Manager 27의 경기 화면을 중계방송 스타일로 바꾸는 비�
 - 골 / 교체 / 오프사이드 팝업, 승부차기 화면
 - 경기 중요도에 따라 다르게 나오는 경기 전 음악 (음악 파일은 직접 넣어야 합니다)
 
+[인게임 영상](https://youtu.be/-l9FwK-OK1M) (경기 프리뷰, 주목할 선수, 중계진 소개 화면과 해설은 FMJH의 해설패치입니다)
+
 ## 다운로드
 
 [최신 버전 받기](https://github.com/dsgsdfhsdf/FM-BroadcastUI-Releases/releases/latest)
@@ -21,7 +23,7 @@ Football Manager 27의 경기 화면을 중계방송 스타일로 바꾸는 비�
 
 ## 필요한 것
 
-- Steam판 Football Manager 27
+- Football Manager 27 (Windows). Steam판은 실제 게임에서 확인했습니다. 에픽게임즈판과 게임패스판은 설치기가 게임을 찾아 설치하지만, 실제 게임에서는 아직 확인하지 못했습니다.
 - BepInEx 6 (IL2CPP)
 - FMJH 해설패치와 함께 쓰는 경우: **경기 전 방송 0.12.5 이상 원본을 [FMJH](https://mods.jhstudiogames.com)에서 먼저 설치**해 주세요.
 
@@ -31,7 +33,7 @@ Football Manager 27의 경기 화면을 중계방송 스타일로 바꾸는 비�
 2. `BroadcastUI-Setup.exe`를 실행합니다. 게임 폴더는 자동으로 찾습니다.
 3. 두 가지를 고르고 설치를 누릅니다.
 
-FM이 업데이트되거나 Steam에서 파일 무결성 검사를 하면 화면이 원래대로 돌아갈 수 있습니다. 다시 실행해서 설치하면 됩니다.
+FM이 업데이트되거나 게임 파일 검사(무결성 확인)를 하면 화면이 원래대로 돌아갈 수 있습니다. 다시 실행해서 설치하면 됩니다.
 
 ## 업데이트
 
@@ -39,10 +41,26 @@ FM이 업데이트되거나 Steam에서 파일 무결성 검사를 하면 화면
 
 ## 음악 넣기
 
-`Football Manager 27\BepInEx\config\BroadcastUI.Bgm` 폴더에 음악 파일을 넣으면 무작위로 재생됩니다.
+`Football Manager 27\BepInEx\config\BroadcastUI.Bgm` 폴더에 음악 파일(mp3, wav, wma)을 넣으면 경기마다 한 곡이 무작위로 재생됩니다.
 
 - `normal`: 일반 리그 경기, 친선경기 등
-- `heavy`: 더비, 토너먼트, 플레이오프, 결승 등
+- `heavy`: 더비, 결승, 국내 컵대회, 유럽대항전 토너먼트, 리그 플레이오프, 국가대표 대회 본선
+
+## 음량 조절과 음악 끄기
+
+FM을 한 번 실행하면 `Football Manager 27\BepInEx\config\local.fm27.broadcastui.bgm.cfg` 파일이 생깁니다. 고친 뒤 FM을 다시 켜 주세요.
+
+- 전체 음량: `Volume = 60` (0부터 100까지)
+- 음악 끄기: `Enabled = false`
+- 곡마다 다른 음량: `BroadcastUI.Bgm` 폴더에 `volumes.txt`를 만들고 한 줄에 하나씩 `곡 파일 이름 = 70`처럼 적습니다. 다음 경기부터 적용됩니다.
+
+경기 전 방송과 함께 쓰면 넣어 둔 곡이 그 라인업 배경음악 대신 나옵니다. BroadcastUI 음악만 끄면 경기 전 방송의 배경음악이 나오므로, 둘 다 끄려면 `local.fm27.prematchbroadcast.cfg`에서도 `Music = false`로 바꿔 주세요.
+
+## 해설 연동
+
+- BroadcastUI만: 선수 소개가 정해진 시간에 맞춰 넘어갑니다.
+- FMJH의 경기 전 방송과 함께: 경기 프리뷰와 주목할 선수 화면이 이어지고, 라인업은 BroadcastUI 화면으로 나옵니다.
+- FMJH의 해설 플러그인까지: 우리 팀은 해설이 그 줄의 선수를 다 부를 때까지 화면이 기다립니다. 해설 음성은 FMJH의 안내에 따라 따로 준비해야 합니다.
 
 ## 제거
 
