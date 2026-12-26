@@ -4,7 +4,7 @@ Football Manager 27의 경기 화면을 중계방송 스타일로 바꾸는 비�
 
 - 스코어보드, 라인업 쇼케이스, 포메이션 화면, 순위표
 - 골 / 교체 / 옐로·레드카드 / 부상 / VAR / 오프사이드 팝업, 승부차기 화면
-- 경기 중요도에 따라 다르게 나오는 경기 전 음악 (음악 파일은 직접 넣어야 합니다)
+- 경기 중요도에 따라 다르게 나오는 경기 전 음악 (8곡 포함)
 
 [인게임 영상](https://youtu.be/-l9FwK-OK1M) (경기 프리뷰, 주목할 선수, 중계진 소개 화면과 해설은 FMJH의 해설패치입니다)
 
@@ -39,12 +39,12 @@ FM이 업데이트되거나 게임 파일 검사(무결성 확인)를 하면 화
 
 실행할 때마다 새 버전을 확인합니다. 새 버전이 있으면 업데이트 버튼이 나오고, 누르면 받아서 설치까지 이어갑니다.
 
-## 음악 넣기
+## 경기 전 음악
 
-`Football Manager 27\BepInEx\config\BroadcastUI.Bgm` 폴더에 음악 파일(mp3, wav, wma)을 넣으면 경기마다 한 곡이 무작위로 재생됩니다.
+BroadcastUI용으로 만든 8곡이 들어 있어서 설치하면 바로 나옵니다. 경기마다 한 곡이 무작위로 재생됩니다. `Football Manager 27\BepInEx\config\BroadcastUI.Bgm` 폴더에 원하는 곡(mp3, wav, wma)을 더 넣거나, 듣기 싫은 곡을 지우면 됩니다.
 
-- `normal`: 일반 리그 경기, 친선경기 등
-- `heavy`: 더비, 결승, 국내 컵대회, 유럽대항전 토너먼트, 리그 플레이오프, 국가대표 대회 본선
+- `normal` (5곡): 일반 리그 경기, 친선경기 등
+- `heavy` (3곡): 더비, 결승, 국내 컵대회, 유럽대항전 토너먼트, 리그 플레이오프, 국가대표 대회 본선
 
 ## 음량 조절과 음악 끄기
 
@@ -52,9 +52,9 @@ FM을 한 번 실행하면 `Football Manager 27\BepInEx\config\local.fm27.broadc
 
 - 전체 음량: `Volume = 60` (0부터 100까지)
 - 음악 끄기: `Enabled = false`
-- 곡마다 다른 음량: `BroadcastUI.Bgm` 폴더에 `volumes.txt`를 만들고 한 줄에 하나씩 `곡 파일 이름 = 70`처럼 적습니다. 다음 경기부터 적용됩니다.
+- 곡마다 다른 음량: `BroadcastUI.Bgm` 폴더의 `volumes.txt`에 한 줄에 하나씩 `곡 파일 이름 = 70`처럼 적습니다. 다음 경기부터 적용됩니다.
 
-경기 전 방송과 함께 쓰면 넣어 둔 곡이 그 라인업 배경음악 대신 나옵니다. BroadcastUI 음악만 끄면 경기 전 방송의 배경음악이 나오므로, 둘 다 끄려면 `local.fm27.prematchbroadcast.cfg`에서도 `Music = false`로 바꿔 주세요.
+경기 전 방송과 함께 쓰면 BroadcastUI의 곡이 그 라인업 배경음악 대신 나옵니다. BroadcastUI 음악만 끄면 경기 전 방송의 배경음악이 나오므로, 둘 다 끄려면 `local.fm27.prematchbroadcast.cfg`에서도 `Music = false`로 바꿔 주세요.
 
 ## 해설 연동
 
@@ -64,7 +64,7 @@ FM을 한 번 실행하면 `Football Manager 27\BepInEx\config\local.fm27.broadc
 
 ## 제거
 
-`BroadcastUI-Setup.exe`를 실행하고 왼쪽 아래의 "BroadcastUI 제거"를 누릅니다. 게임 파일은 원래대로 돌아가고, 넣어 둔 음악은 남습니다.
+`BroadcastUI-Setup.exe`를 실행하고 왼쪽 아래의 "BroadcastUI 제거"를 누릅니다. 게임 파일은 원래대로 돌아가고, 직접 넣은 음악은 남습니다.
 
 ## 원작자 표기
 
